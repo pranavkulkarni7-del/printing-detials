@@ -1,4 +1,9 @@
-print = ("enter student name:")
-print = ("enter student age:")
-print = ("enter student usn:")
-print = ("enter student address:")
+name="pranav"
+age=19
+usn=173
+address="bidar"
+print("Name:",{name})
+print("Age:",{age})
+print("USN:",{usn})
+print("Address:",{adress})
+
